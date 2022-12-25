@@ -71,10 +71,10 @@ npm run help
 ```
 Configure **Nginx** and **Certbot** if used.
 
+*(Optional)* For bash script start, refer [here](bash_start)
+
 ## Starting the Server
 After successful installation and configuration using the above steps, SuperNodeStorage can be started using:
 ```
 npm start -- -PASSWORD=<password>
 ```
-
-For bash script start, refer [here](bash_start)
