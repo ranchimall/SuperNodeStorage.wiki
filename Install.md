@@ -76,3 +76,5 @@ After successful installation and configuration using the above steps, SuperNode
 ```
 npm start -- -PASSWORD=<password>
 ```
+
+For bash script start, refer [here](bash_start)
