@@ -1,4 +1,4 @@
-## Create start bash script
+## Create start bash script (Optional)
 Bash script can be created to start the node (if needed). Useful for adding to startup sequence using `systemctl` or `supervisord`.
 
 Create the bash script file
