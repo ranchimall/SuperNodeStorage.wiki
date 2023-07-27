@@ -6,7 +6,10 @@ Create the bash script file
 touch bash_start.sh
 nano bash_start.sh
 ```
+***Note***: Filename starting with bash_start are added to git-ignore
+
 Copy the following into the file:
+- basic
 ```
 #!/bin/sh
 
@@ -32,7 +35,34 @@ nvm use --lts
 npm start -- -password=<password> --debug >> log.txt 2>&1
 wait
 ```
-***Note***: Filename starting with bash_start are added to git-ignore
+
+- If adding for startup (supervisord)
+```
+#!/bin/sh
+
+cd <path/to/repo/dir>/SuperNodeStorage/
+PATH="<path/to/npm/>:$PATH"
+
+current_date=$(date)
+echo "\n---$current_date" >> log.txt
+
+npm start -- -password=<password> --debug >> log.txt 2>&1
+wait
+```
+
+`<path/to/repo/dir>` is the directory path to the SuperNodeStorage. Can be obtained using `pwd`
+
+`<path/to/npm/>` is the path to bin directory for npm. Can be obtained using `whereis node` or `whereis npm`
+
+example:
+```
+cd /home/user/SuperNodeStorage/
+PATH="/usr/bin:$PATH"
+```
+```
+cd /home/user/SuperNodeStorage/
+PATH="/home/user/.nvm/versions/node/v18.12.1/bin:$PATH"
+```
 
 Add executable permission to the file
 ```
